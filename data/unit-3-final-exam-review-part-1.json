@@ -1,0 +1,292 @@
+{
+  "id": "unit-3-final-exam-review-part-1",
+  "title": "Unit 3 Final Exam Review — Part 1",
+  "subtitle": "Ratios, Simplifying, Error Analysis & Scaling (Fresh Exam Numbers & Student Trap Fixes)",
+  "grade": "Grade 6",
+  "subject": "Math",
+  "unit": "Unit 3: Ratios & Rates (Part 1)",
+  "lang": "en",
+  "stages": [
+    {
+      "id": 1,
+      "type": "mc",
+      "skill": "Part-to-Part & Simplifying",
+      "context": "An arcade prize box holds <strong>15 Gold Tokens</strong>, <strong>10 Silver Tokens</strong>, and <strong>5 Bronze Tokens</strong>.",
+      "question": "What is the part-to-part ratio of Silver Tokens to Bronze Tokens in simplest form?",
+      "options": [
+        "2 : 1",
+        "1 : 2",
+        "10 : 5",
+        "1 : 3"
+      ],
+      "correct": "2 : 1",
+      "traps": {
+        "1 : 2": "Order Trap! You flipped the ratio to Bronze : Silver. Read left-to-right: Silver (10) first, Bronze (5) second -> 10 : 5 = 2 : 1.",
+        "10 : 5": "Not simplified yet! Divide both 10 and 5 by their GCF (5) to get 2 : 1.",
+        "1 : 3": "Careful! 1 : 3 is Silver to ALL tokens (10 : 30), not Silver to Bronze."
+      },
+      "hint": "Write Silver first (10) and Bronze second (5), then divide both numbers by 5.",
+      "explanation": "Silver to Bronze is 10 : 5. Dividing both terms by 5 gives 2 : 1."
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "skill": "Part-to-Whole & Simplifying",
+      "context": "An art box contains <strong>8 Blue Markers</strong>, <strong>12 Green Markers</strong>, and <strong>4 Purple Markers</strong>.",
+      "question": "What is the part-to-whole ratio of Purple Markers to TOTAL markers in simplest form?",
+      "options": [
+        "1 : 6",
+        "1 : 5",
+        "4 : 24",
+        "6 : 1"
+      ],
+      "correct": "1 : 6",
+      "traps": {
+        "1 : 5": "Part-to-Whole Trap! You compared Purple (4) to the other markers (20) instead of ALL markers (8 + 12 + 4 = 24).",
+        "4 : 24": "Good total, but simplify! Divide both 4 and 24 by 4.",
+        "6 : 1": "Order Trap! Purple (4) comes first and Total (24) comes second -> 4 : 24 = 1 : 6."
+      },
+      "hint": "First add ALL markers (8 + 12 + 4 = 24), then simplify 4 : 24.",
+      "explanation": "Total markers = 8 + 12 + 4 = 24. Purple to Total = 4 : 24, which simplifies to 1 : 6."
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "skill": "Updating the Whole",
+      "context": "Same art box: <strong>8 Blue</strong>, <strong>12 Green</strong>, and <strong>4 Purple Markers</strong> (Total = 24). You add <strong>6 MORE Purple Markers</strong> into the box!",
+      "question": "What is the NEW simplified ratio of Purple Markers to TOTAL markers?",
+      "options": [
+        "1 : 3",
+        "5 : 12",
+        "1 : 4",
+        "3 : 1"
+      ],
+      "correct": "1 : 3",
+      "traps": {
+        "5 : 12": "Heavy Box Trap! When you add 6 Purple markers, the TOTAL also increases: 24 + 6 = 30 (not 24). 10 : 30 simplifies to 1 : 3!",
+        "1 : 4": "Check your addition! 4 + 6 = 10 Purple markers, and 24 + 6 = 30 Total markers.",
+        "3 : 1": "Order Trap! Purple (10) comes first, Total (30) comes second -> 1 : 3."
+      },
+      "hint": "Add 6 to Purple (4 + 6 = 10) AND add 6 to the Total (24 + 6 = 30), then simplify.",
+      "explanation": "New Purple = 10, New Total = 30. Ratio 10 : 30 divides by 10 to give 1 : 3."
+    },
+    {
+      "id": 4,
+      "type": "slider",
+      "skill": "Tape Diagrams & Batch Scaling",
+      "context": "1 Batch of Tropical Fizz (<strong>10 cups total</strong>) uses: <strong>2 cups Mango</strong>, <strong>3 cups Berry</strong>, and <strong>5 cups Coconut Water</strong>.",
+      "question": "A party needs 50 cups of Tropical Fizz using the exact same ratio. Slide to set how many cups of Coconut Water you need!",
+      "sliderLabel": "Coconut Water",
+      "unit": "cups",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "start": 5,
+      "answer": 25,
+      "tolerance": 0.01,
+      "traps": {
+        "15": "That is for Berry (3 x 5 = 15), not Coconut Water (5 x 5 = 25)!",
+        "10": "That is for Mango (2 x 5 = 10), not Coconut Water!",
+        "5": "5 cups is only for 1 batch (10 cups). For 50 cups you need 5 batches: 5 x 5 = 25!"
+      },
+      "hint": "Find how many batches fit into 50 cups: 50 / 10 = 5 batches. Then multiply Coconut Water (5) by 5.",
+      "explanation": "50 / 10 = 5 batches. 5 cups Coconut Water x 5 batches = 25 cups."
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "skill": "Error Analysis",
+      "context": "A desert reserve has <strong>12 Falcons</strong> and <strong>30 Camels</strong>. A student wrote the simplified ratio of <strong>Falcons to Camels</strong> as <strong>5 : 2</strong>.",
+      "question": "What mistake did the student make, and what is the correct simplified ratio?",
+      "options": [
+        "Reversed the order of terms! Correct ratio: 2 : 5",
+        "Subtracted instead of dividing! Correct ratio: 2 : 5",
+        "Compared part-to-whole! Correct ratio: 2 : 7",
+        "Divided by different numbers! Correct ratio: 3 : 5"
+      ],
+      "correct": "Reversed the order of terms! Correct ratio: 2 : 5",
+      "traps": {
+        "Subtracted instead of dividing! Correct ratio: 2 : 5": "They actually divided by 6 correctly (30/6=5, 12/6=2), but they put Camels first instead of Falcons!",
+        "Compared part-to-whole! Correct ratio: 2 : 7": "They compared the two parts, just in reverse order.",
+        "Divided by different numbers! Correct ratio: 3 : 5": "Check 12 : 30 divided by 6 -> 2 : 5."
+      },
+      "hint": "Look at which animal is named first: Falcons (12) to Camels (30).",
+      "explanation": "Falcons to Camels is 12 : 30. Dividing both by 6 gives 2 : 5, not 5 : 2."
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "skill": "Error Analysis",
+      "context": "A student tried to simplify <strong>18 : 27</strong> and wrote: <em>'18 - 9 = 9 and 27 - 9 = 18, so the answer is 9 : 18.'</em>",
+      "question": "What mistake did the student make, and what is the correct simplified ratio?",
+      "options": [
+        "Subtracted instead of dividing! Correct ratio: 2 : 3",
+        "Reversed the order! Correct ratio: 3 : 2",
+        "Divided by different numbers! Correct ratio: 2 : 3",
+        "The student is correct: 9 : 18 is simplest form"
+      ],
+      "correct": "Subtracted instead of dividing! Correct ratio: 2 : 3",
+      "traps": {
+        "The student is correct: 9 : 18 is simplest form": "Equivalent ratios NEVER use subtraction! You must divide both terms by their GCF (9).",
+        "Reversed the order! Correct ratio: 3 : 2": "18 is smaller than 27, so the first term stays smaller (2 : 3)."
+      },
+      "hint": "Equivalent ratios are made by multiplying or dividing both terms by the same number—never subtracting!",
+      "explanation": "Divide both 18 and 27 by their GCF (9): 18 / 9 = 2 and 27 / 9 = 3 -> 2 : 3."
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "skill": "Error Analysis",
+      "context": "To simplify <strong>16 : 24</strong>, a student wrote: <em>'16 / 2 = 8 and 24 / 3 = 8, so the simplified ratio is 8 : 8.'</em>",
+      "question": "What mistake did the student make, and what is the correct simplified ratio?",
+      "options": [
+        "Divided by different numbers (2 and 3) instead of the same GCF (8)! Correct: 2 : 3",
+        "Subtracted instead of dividing! Correct: 2 : 3",
+        "Reversed the order of terms! Correct: 3 : 2",
+        "Forgot to add the total! Correct: 2 : 5"
+      ],
+      "correct": "Divided by different numbers (2 and 3) instead of the same GCF (8)! Correct: 2 : 3",
+      "traps": {
+        "Subtracted instead of dividing! Correct: 2 : 3": "Look closely at the symbols: they divided, but used /2 on one side and /3 on the other!",
+        "Reversed the order of terms! Correct: 3 : 2": "Keep the order 16 : 24 -> 2 : 3."
+      },
+      "hint": "Whatever you divide the first term by, you MUST divide the second term by the exact same number!",
+      "explanation": "Both terms must be divided by the same GCF (8): 16 / 8 = 2 and 24 / 8 = 3 -> 2 : 3."
+    },
+    {
+      "id": 8,
+      "type": "numeric",
+      "skill": "Ratio Scaling (Pigment Fix)",
+      "context": "A paint shop mixes <strong>12 drops of Crimson</strong> with <strong>3 drops of Gold</strong> to create Sunset Orange.",
+      "question": "To make the exact same shade using 36 drops of Crimson, how many drops of Gold are needed?",
+      "placeholder": "Enter drops of Gold...",
+      "answer": 9,
+      "tolerance": 0.01,
+      "traps": {
+        "12": "Scaling Trap! Check 36 / 12 carefully: 12 x 3 = 36 (NOT x 4!). So multiply Gold by 3: 3 x 3 = 9 drops.",
+        "6": "Check your scale factor! 12 x 3 = 36, so multiply 3 drops of Gold by 3 (not 2).",
+        "27": "Don't add 24 to both sides! Ratios scale by multiplication: 36 / 12 = 3, so 3 x 3 = 9."
+      },
+      "hint": "Find the multiplier from 12 to 36 (36 / 12 = 3), then multiply 3 drops of Gold by that same number.",
+      "explanation": "Since 12 x 3 = 36 drops of Crimson, multiply Gold by 3: 3 x 3 = 9 drops of Gold."
+    },
+    {
+      "id": 9,
+      "type": "numeric",
+      "skill": "Scaling Down to 1 Unit",
+      "context": "Same Sunset Orange paint recipe: <strong>12 drops of Crimson</strong> for every <strong>3 drops of Gold</strong>.",
+      "question": "How many drops of Crimson are needed for just 1 drop of Gold?",
+      "placeholder": "Enter drops of Crimson...",
+      "answer": 4,
+      "tolerance": 0.01,
+      "traps": {
+        "3": "Division Check! 12 / 3 = 4 (because 4 x 3 = 12), not 3!",
+        "9": "Subtraction Trap! Don't do 12 - 3 = 9. Divide both 12 and 3 by 3 to get 4 : 1."
+      },
+      "hint": "Divide both 12 and 3 by 3 so Gold becomes 1.",
+      "explanation": "12 / 3 = 4. You need 4 drops of Crimson for 1 drop of Gold."
+    },
+    {
+      "id": 10,
+      "type": "numeric",
+      "skill": "Ratio Tables (Non-Doubling)",
+      "context": "A tailor's ratio table shows: <strong>8 meters of silk</strong> needs <strong>2 gold clasps</strong> (ratio 8 : 2 = 4 : 1).",
+      "question": "How many gold clasps are needed for 12 meters of silk?",
+      "placeholder": "Enter number of clasps...",
+      "answer": 3,
+      "tolerance": 0.01,
+      "traps": {
+        "6": "Doubling Trap! 12 is NOT double 8! First find the unit rule: 8 / 2 = 4 meters per clasp. Then 12 / 4 = 3 clasps!",
+        "4": "Check the unit rate: every 4 meters needs 1 clasp. 12 / 4 = 3 clasps (16 meters would need 4)."
+      },
+      "hint": "Simplify 8 : 2 to 4 : 1 (4 meters per 1 clasp). How many 4s fit into 12?",
+      "explanation": "Unit ratio is 4 meters per 1 clasp. For 12 meters: 12 / 4 = 3 gold clasps."
+    },
+    {
+      "id": 11,
+      "type": "numeric",
+      "skill": "Landmark Ratio Scaling",
+      "context": "A heritage fort has <strong>4 wind towers</strong> and <strong>10 carved arches</strong>.",
+      "question": "A larger palace uses the exact same ratio and has 14 wind towers. How many carved arches does it have?",
+      "placeholder": "Enter carved arches...",
+      "answer": 35,
+      "tolerance": 0.01,
+      "traps": {
+        "20": "Careful! Don't just add 10. Simplify 4 : 10 to 2 : 5 first, then scale 2 -> 14 (x 7), so 5 x 7 = 35!",
+        "28": "Check your simplified ratio: 4 : 10 simplifies to 2 : 5 (not 1 : 2). Multiply 5 x 7 = 35."
+      },
+      "hint": "Step 1: Simplify 4 : 10 to 2 : 5. Step 2: Since 2 x 7 = 14 wind towers, multiply 5 arches by 7!",
+      "explanation": "4 : 10 simplifies to 2 : 5. Scaling by 7 (2 x 7 = 14) gives 5 x 7 = 35 carved arches."
+    },
+    {
+      "id": 12,
+      "type": "numeric",
+      "skill": "Multi-Part Total Scaling",
+      "context": "Every signature bouquet has <strong>5 Tulips</strong>, <strong>3 Lilies</strong>, and <strong>2 Orchids</strong> (Total = 10 flowers).",
+      "question": "A giant banquet bouquet has 40 flowers in the exact same ratio. How many Tulips are in it?",
+      "placeholder": "Enter number of Tulips...",
+      "answer": 20,
+      "tolerance": 0.01,
+      "traps": {
+        "12": "12 is the number of Lilies (3 x 4). The question asks for Tulips (5 x 4 = 20)!",
+        "8": "8 is the number of Orchids (2 x 4). The question asks for Tulips (5 x 4 = 20)!",
+        "15": "Check the scale factor: 40 / 10 = 4 bouquets (not 3). 5 x 4 = 20 Tulips."
+      },
+      "hint": "Find how many bouquets make 40 flowers (40 / 10 = 4), then multiply 5 Tulips by 4.",
+      "explanation": "40 / 10 = 4 bouquets. 5 Tulips x 4 = 20 Tulips."
+    },
+    {
+      "id": 13,
+      "type": "boss",
+      "skill": "Unit 3 Part 1 Boss",
+      "context": "🤖 <strong>RATIO MECH BOSS!</strong> Defeat all 3 phases combining Error Analysis, Mixed-Number Scaling, and Decimal Scaling!",
+      "question": "Prepare for Boss Battle!",
+      "phases": [
+        {
+          "type": "mc",
+          "question": "A basket has 9 red apples and 15 green apples. Noob wrote '3 : 5' for red apples to TOTAL apples. What is the true simplified ratio of red apples to TOTAL apples?",
+          "options": [
+            "3 : 8",
+            "3 : 5",
+            "5 : 8",
+            "9 : 24"
+          ],
+          "correct": "3 : 8",
+          "traps": {
+            "3 : 5": "That's Noob's Part-to-Part trap! Total apples = 9 + 15 = 24. Simplify 9 : 24 -> 3 : 8.",
+            "9 : 24": "Simplify 9 : 24 by dividing both by 3 -> 3 : 8!",
+            "5 : 8": "5 : 8 is green apples to total. We want RED apples (9) to total (24)."
+          },
+          "hint": "Total apples = 9 + 15 = 24. Divide both 9 and 24 by 3.",
+          "explanation": "9 : 24 divided by 3 equals 3 : 8."
+        },
+        {
+          "type": "numeric",
+          "question": "1 batch of hot cocoa uses 1.5 cups (1 1/2 cups) of milk. How many cups of milk are needed for 3 batches? (Write as a decimal)",
+          "placeholder": "e.g. 4.5",
+          "answer": 4.5,
+          "tolerance": 0.01,
+          "traps": {
+            "2": "Careful! Don't confuse 4 1/2 with 4/2! 1.5 + 1.5 + 1.5 = 4.5 cups!",
+            "3.5": "Check 1.5 x 3: (1 x 3) + (0.5 x 3) = 3 + 1.5 = 4.5 cups!"
+          },
+          "hint": "Multiply 1.5 x 3 (or add 1.5 + 1.5 + 1.5).",
+          "explanation": "1.5 x 3 = 4.5 cups (4 1/2 cups)."
+        },
+        {
+          "type": "numeric",
+          "question": "FINAL HIT! A trail mix uses 2.5 cups of cashews for every 6 cups of cranberries. If you have 10 cups of cashews, how many cups of cranberries do you need?",
+          "placeholder": "Enter cups...",
+          "answer": 24,
+          "tolerance": 0.01,
+          "traps": {
+            "12": "Check 10 / 2.5: 2.5 x 4 = 10 (scale factor is 4, not 2!). 6 x 4 = 24.",
+            "18": "Scale factor is 10 / 2.5 = 4 (not 3). Multiply 6 x 4 = 24."
+          },
+          "hint": "Clear the decimal: 10 / 2.5 = 100 / 25 = 4. Then multiply 6 x 4!",
+          "explanation": "10 / 2.5 = 4. Multiply 6 cranberries x 4 = 24 cups! BOSS DEFEATED!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "id": "unit-3-final-exam-review-part-2",
+  "title": "Unit 3 Final Exam Review — Part 2",
+  "subtitle": "Rates, Unit Rates, Time Conversion, Better Buy & Commuter Budgets (Student Trap Fixes)",
+  "grade": "Grade 6",
+  "subject": "Math",
+  "unit": "Unit 3: Ratios & Rates (Part 2)",
+  "lang": "en",
+  "stages": [
+    {
+      "id": 1,
+      "type": "mc",
+      "skill": "Rate vs Unit Rate vs Neither",
+      "context": "Remember: A <strong>Unit Rate</strong> compares two different units where the second term is <strong>1</strong>.",
+      "question": "Which of the following descriptions is a UNIT RATE?",
+      "options": [
+        "54 kilometers per hour",
+        "$28 for 4 movie tickets",
+        "140 pages",
+        "90 meters"
+      ],
+      "correct": "54 kilometers per hour",
+      "traps": {
+        "$28 for 4 movie tickets": "That is a Rate (second term is 4, not 1). Per 1 ticket ($7/ticket) would be a Unit Rate.",
+        "140 pages": "That is Neither—it only has one quantity!",
+        "90 meters": "That is Neither—it only has one quantity!"
+      },
+      "hint": "Look for the phrase with 'per' (meaning 'for 1').",
+      "explanation": "54 kilometers per hour means 54 km in 1 hour, so it is a Unit Rate."
+    },
+    {
+      "id": 2,
+      "type": "numeric",
+      "skill": "Double Number Line Unit Rate",
+      "context": "Maya earns <strong>$64</strong> for tutoring <strong>4 hours</strong> at a constant hourly rate.",
+      "question": "What is Maya's unit rate in dollars per hour?",
+      "placeholder": "Enter dollars per hour...",
+      "answer": 16,
+      "tolerance": 0.01,
+      "traps": {
+        "256": "Divide, don't multiply! $64 / 4 hours = $16 per hour.",
+        "14": "Check your division: 4 x 16 = 64 (4 x 14 = 56)."
+      },
+      "hint": "Divide total earnings ($64) by total hours (4).",
+      "explanation": "$64 / 4 hours = $16 per hour."
+    },
+    {
+      "id": 3,
+      "type": "slider",
+      "skill": "Decimal Unit Rate Division",
+      "context": "A delivery drone flies <strong>52 meters</strong> in <strong>8 seconds</strong> at a constant speed.",
+      "question": "Slide to set the drone's exact unit rate in meters per second (52 / 8)!",
+      "sliderLabel": "Drone Speed",
+      "unit": "m/s",
+      "min": 0,
+      "max": 10,
+      "step": 0.5,
+      "start": 2,
+      "answer": 6.5,
+      "tolerance": 0.01,
+      "traps": {
+        "6": "Remainder Trap! 8 x 6 = 48 leaves a remainder of 4. Add .0 -> 40 / 8 = 5, so 52 / 8 = 6.5!",
+        "7": "Too high! 8 x 7 = 56, which is more than 52. Try 6.5."
+      },
+      "hint": "Divide 52 by 8. Don't drop the remainder 4: 4 / 8 = 0.5!",
+      "explanation": "52 meters / 8 seconds = 6.5 meters per second."
+    },
+    {
+      "id": 4,
+      "type": "numeric",
+      "skill": "Time Conversion & Speed",
+      "context": "A cheetah runs at a constant speed of <strong>14 meters per second</strong>.",
+      "question": "How many meters will the cheetah travel in 3 minutes? (Convert minutes to seconds first!)",
+      "placeholder": "Enter total meters...",
+      "answer": 2520,
+      "tolerance": 0.01,
+      "traps": {
+        "42": "Time Unit Trap! You multiplied 14 x 3 minutes, but the speed is per SECOND! First do 3 min x 60 = 180 sec, then 14 x 180 = 2,520 meters!",
+        "840": "840 meters is for 1 minute (14 x 60). Multiply by 3 minutes -> 2,520 meters!"
+      },
+      "hint": "Step 1: 3 minutes x 60 seconds = 180 seconds. Step 2: 14 m/s x 180 s = ?",
+      "explanation": "3 minutes = 180 seconds. 14 m/s x 180 s = 2,520 meters."
+    },
+    {
+      "id": 5,
+      "type": "numeric",
+      "skill": "Two-Step Unit Price Scaling",
+      "context": "A paddleboard shop rents boards for <strong>$14 for 8 hours</strong> at a constant hourly rate.",
+      "question": "How much will it cost (in dollars) to rent a paddleboard for 6 hours?",
+      "placeholder": "e.g. 10.50",
+      "answer": 10.5,
+      "tolerance": 0.01,
+      "traps": {
+        "1.75": "You nailed Step 1 ($14 / 8 = $1.75 per hour)! Now do Step 2: multiply $1.75 x 6 hours = $10.50!",
+        "12": "Don't subtract 2 hours -> $2! Find the exact hourly rate ($14 / 8 = $1.75), then multiply by 6.",
+        "8": "Step 1: $14 / 8 = $1.75/hr. Step 2: $1.75 x 6 = $10.50."
+      },
+      "hint": "Step 1: Divide $14 / 8 = $1.75 per hour. Step 2: Multiply $1.75 x 6 hours.",
+      "explanation": "$14 / 8 hours = $1.75/hour. For 6 hours: 6 x $1.75 = $10.50."
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "skill": "Better Buy Comparison",
+      "context": "Compare two snack box deals:<br>• <strong>Deal A:</strong> $7 for 5 boxes<br>• <strong>Deal B:</strong> $6 for 4 boxes",
+      "question": "Which deal is the Better Buy (lowest cost per box)?",
+      "options": [
+        "Deal A ($1.40 per box)",
+        "Deal B ($1.50 per box)",
+        "Equivalent (same unit price)"
+      ],
+      "correct": "Deal A ($1.40 per box)",
+      "traps": {
+        "Deal B ($1.50 per box)": "Lower sticker price ($6) does not always mean Better Buy! Deal A is $7/5 = $1.40/box, while Deal B is $6/4 = $1.50/box.",
+        "Equivalent (same unit price)": "Divide both carefully: $7 / 5 = $1.40, while $6 / 4 = $1.50."
+      },
+      "hint": "Find both unit prices: $7 / 5 and $6 / 4. The smaller number is the Better Buy!",
+      "explanation": "Deal A = $1.40/box, Deal B = $1.50/box. Deal A saves $0.10 per box!"
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "skill": "Better Buy (Equivalent Rates)",
+      "context": "Compare two concert ticket packs:<br>• <strong>Pack A:</strong> $36 for 8 tickets<br>• <strong>Pack B:</strong> $54 for 12 tickets",
+      "question": "Which pack is the Better Buy, or are they Equivalent?",
+      "options": [
+        "Equivalent — both cost $4.50 per ticket",
+        "Pack A is cheaper ($4.00 per ticket)",
+        "Pack B is cheaper ($4.25 per ticket)"
+      ],
+      "correct": "Equivalent — both cost $4.50 per ticket",
+      "traps": {
+        "Pack A is cheaper ($4.00 per ticket)": "Check 36 / 8: 8 x 4 = 32 (rem 4) -> 4.50! And 54 / 12 = 4.50 too!",
+        "Pack B is cheaper ($4.25 per ticket)": "Check 54 / 12: 12 x 4 = 48 (rem 6) -> 6/12 = 0.50 -> $4.50!"
+      },
+      "hint": "Calculate $36 / 8 and $54 / 12 carefully.",
+      "explanation": "$36 / 8 = $4.50 per ticket and $54 / 12 = $4.50 per ticket. They are Equivalent!"
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "skill": "Comparing Speeds",
+      "context": "• <strong>Train A</strong> travels <strong>280 miles in 4 hours</strong>.<br>• <strong>Train B</strong> travels <strong>360 miles in 5 hours</strong>.",
+      "question": "Which train travels at a faster speed (more miles per hour)?",
+      "options": [
+        "Train B (72 mph vs 70 mph)",
+        "Train A (70 mph vs 68 mph)",
+        "Equivalent (both travel 70 mph)"
+      ],
+      "correct": "Train B (72 mph vs 70 mph)",
+      "traps": {
+        "Train A (70 mph vs 68 mph)": "Check Train B: 360 / 5 = 72 mph (because 5 x 70 = 350, plus 10/5 = 2 -> 72)!",
+        "Equivalent (both travel 70 mph)": "Train A is 70 mph, but 360 / 5 = 72 mph!"
+      },
+      "hint": "Divide 280 / 4 for Train A and 360 / 5 for Train B.",
+      "explanation": "Train A = 280 / 4 = 70 mph. Train B = 360 / 5 = 72 mph. Train B is faster!"
+    },
+    {
+      "id": 9,
+      "type": "numeric",
+      "skill": "Difference in Unit Prices",
+      "context": "At a fruit stand:<br>• <strong>4-lb bag of oranges</strong> costs <strong>$10.00</strong><br>• <strong>8-lb bag of oranges</strong> costs <strong>$14.00</strong>",
+      "question": "What is the DIFFERENCE in price per pound between the 4-lb bag and the 8-lb bag (in dollars)?",
+      "placeholder": "e.g. 0.75",
+      "answer": 0.75,
+      "tolerance": 0.01,
+      "traps": {
+        "0.45": "Borrowing Trap! Line up decimals carefully: $2.50 - $1.75 = $0.75 (not $0.45)!",
+        "4": "You subtracted the total bag prices ($14 - $10) instead of the unit prices ($2.50 - $1.75)!",
+        "1.25": "Check your borrowing! 2.50 - 1.75 = 0.75 (since 1.75 + 0.75 = 2.50)."
+      },
+      "hint": "Step 1: 4-lb unit price = $10 / 4 = $2.50/lb. Step 2: 8-lb unit price = $14 / 8 = $1.75/lb. Step 3: Subtract!",
+      "explanation": "$2.50/lb - $1.75/lb = $0.75 difference per pound."
+    },
+    {
+      "id": 10,
+      "type": "numeric",
+      "skill": "Multi-Bag Better Buy + Scaling",
+      "context": "Peaches come in 3 crates:<br>• <strong>3-lb crate:</strong> $7.50<br>• <strong>5-lb crate:</strong> $9.50<br>• <strong>8-lb crate:</strong> $16.00",
+      "question": "Using the LOWEST unit price per pound, how much would a 6-lb crate cost (in dollars)?",
+      "placeholder": "e.g. 11.40",
+      "answer": 11.4,
+      "tolerance": 0.01,
+      "traps": {
+        "1.9": "Great job finding the lowest unit price ($1.90/lb)! Now multiply $1.90 x 6 lbs = $11.40!",
+        "12": "$2.00/lb is the 8-lb crate, but the 5-lb crate is cheaper ($9.50 / 5 = $1.90/lb)!",
+        "15": "$2.50/lb is the most expensive crate! Find the lowest unit price first."
+      },
+      "hint": "Unit prices: 3-lb = $2.50/lb, 5-lb = $1.90/lb, 8-lb = $2.00/lb. Multiply the lowest ($1.90) by 6!",
+      "explanation": "Lowest unit price is $9.50 / 5 = $1.90/lb. For 6 lbs: 6 x $1.90 = $11.40."
+    },
+    {
+      "id": 11,
+      "type": "numeric",
+      "skill": "Ratio Table Unit Mix",
+      "context": "An ocean-blue paint mix uses <strong>7 cans of Teal</strong> and <strong>4 cans of White</strong>.",
+      "question": "How many cans of Teal are needed to mix with 1 can of White? (Enter as a decimal)",
+      "placeholder": "e.g. 1.75",
+      "answer": 1.75,
+      "tolerance": 0.01,
+      "traps": {
+        "3": "Subtraction Trap! Don't do 7 - 4 = 3. Divide both terms by 4: 7 / 4 = 1.75!",
+        "1.5": "Check 7 / 4: 4 goes into 7 once (rem 3). 3 / 4 = 0.75, so 1.75!"
+      },
+      "hint": "Divide both 7 and 4 by 4: 7 / 4 = 1 and 3/4 = 1.75.",
+      "explanation": "7 / 4 = 1.75 cans of Teal per 1 can of White."
+    },
+    {
+      "id": 12,
+      "type": "mc",
+      "skill": "Recipe Consistency Check",
+      "context": "<strong>1 Batch Energy Shake:</strong> 4 cups Oats | 2 cups Banana | 1.5 cups Milk | 3 tbsp Peanut Butter.<br><strong>Chef's Giant Batch:</strong> 16 cups Oats | 8 cups Banana | 6 cups Milk | 9 tbsp Peanut Butter.",
+      "question": "Does the Chef's giant batch match the original recipe?",
+      "options": [
+        "No! Peanut Butter is out of proportion (should be 12 tbsp, not 9)",
+        "Yes! Every ingredient was multiplied by 4",
+        "No! Milk is out of proportion (should be 4.5 cups, not 6)",
+        "No! Banana is out of proportion (should be 6 cups, not 8)"
+      ],
+      "correct": "No! Peanut Butter is out of proportion (should be 12 tbsp, not 9)",
+      "traps": {
+        "Yes! Every ingredient was multiplied by 4": "Check Peanut Butter! 3 x 4 = 12 tbsp, but the Chef only used 9 tbsp!",
+        "No! Milk is out of proportion (should be 4.5 cups, not 6)": "Milk is correct for 4 batches: 1.5 x 4 = 6 cups."
+      },
+      "hint": "Oats went from 4 to 16 (x 4 batches). Multiply EVERY ingredient by 4 to spot the imposter!",
+      "explanation": "Oats (4x4=16), Banana (2x4=8), and Milk (1.5x4=6) are x4, but Peanut Butter should be 3x4=12 tbsp, not 9."
+    },
+    {
+      "id": 13,
+      "type": "boss",
+      "skill": "Unit 3 Part 2 Boss",
+      "context": "🤖 <strong>COMMUTER & RATE BOSS!</strong> Crush all 3 exam-style phases to complete your Unit 3 Final Review!",
+      "question": "Prepare for the Final Boss!",
+      "phases": [
+        {
+          "type": "numeric",
+          "question": "Nadia spends $46.50 per week driving to work. Assuming 1 month = 4 weeks, what is her total MONTHLY driving cost (in dollars)?",
+          "placeholder": "e.g. 186",
+          "answer": 186,
+          "tolerance": 0.01,
+          "traps": {
+            "184": "Don't forget the $0.50! 0.50 x 4 = $2.00, so 184 + 2 = $186!",
+            "186.5": "Check 0.50 x 4 = 2.00 exactly -> $186.00."
+          },
+          "hint": "Multiply $46.50 x 4 weeks.",
+          "explanation": "$46.50 x 4 = $186.00 per month."
+        },
+        {
+          "type": "numeric",
+          "question": "A Monthly Metro Pass costs $158. How many dollars per month does Nadia SAVE by buying the Metro Pass instead of driving ($186)?",
+          "placeholder": "Enter dollars saved...",
+          "answer": 28,
+          "tolerance": 0.01,
+          "traps": {
+            "32": "Check your subtraction carefully: 186 - 158 = 28 (since 158 + 28 = 186)!",
+            "38": "Remember to borrow from the 8 in 186! 186 - 158 = 28."
+          },
+          "hint": "Subtract the Metro Pass cost ($158) from the monthly driving cost ($186).",
+          "explanation": "$186 - $158 = $28 saved every month!"
+        },
+        {
+          "type": "numeric",
+          "question": "FINAL HIT! A solar factory builds 72 panels in 8 hours at a constant rate. How many panels will it build in 11 hours?",
+          "placeholder": "Enter total panels...",
+          "answer": 99,
+          "tolerance": 0.01,
+          "traps": {
+            "9": "9 panels/hour is the unit rate (Step 1)! Now multiply 9 x 11 hours = 99 panels!",
+            "88": "Check 72 / 8 = 9 (not 8!). 9 x 11 = 99 panels."
+          },
+          "hint": "Step 1: Find panels per hour (72 / 8). Step 2: Multiply by 11 hours.",
+          "explanation": "72 / 8 = 9 panels/hour. In 11 hours: 9 x 11 = 99 panels! UNIT 3 MASTERED!"
+        }
+      ]
+    }
+  ]
+}
