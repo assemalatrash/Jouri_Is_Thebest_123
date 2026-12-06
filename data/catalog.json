@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "unit-3-final-exam-review-part-1",
+    "title": "Unit 3 Final Exam Review — Part 1",
+    "grade": "Grade 6",
+    "subject": "Math",
+    "unit": "Unit 3: Ratios & Scaling",
+    "lang": "en",
+    "icon": "🧱",
+    "stagesCount": 13,
+    "isNew": true,
+    "description": "Part-to-part & part-to-whole ratios, updating totals, error analysis, pigment & non-doubling table scaling, plus a 3-Phase Boss!"
+  },
+  {
+    "id": "unit-3-final-exam-review-part-2",
+    "title": "Unit 3 Final Exam Review — Part 2",
+    "grade": "Grade 6",
+    "subject": "Math",
+    "unit": "Unit 3: Rates & Better Buy",
+    "lang": "en",
+    "icon": "⚡",
+    "stagesCount": 13,
+    "isNew": true,
+    "description": "Unit rates, decimal division, minutes-to-seconds speed traps, 2-step unit prices, Better Buy probes, recipe consistency & Commuter Boss!"
+  }
+]
