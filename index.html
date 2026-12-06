@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BLOX LEARNING ARENA — Interactive STEM Labs</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/theme.css" />
+</head>
+<body class="antialiased">
+
+  <!-- Top Navigation Bar -->
+  <header class="sticky top-0 z-30 backdrop-blur-md border-b-4 border-[var(--border-panel)] bg-[var(--bg-main)]/90">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-sky-400 to-purple-600 border-2 border-white/20 flex items-center justify-center font-game text-2xl text-white shadow-md -rotate-3">
+          B
+        </div>
+        <div>
+          <h1 class="font-game text-lg sm:text-2xl leading-none">BLOX LEARNING ARENA</h1>
+          <p class="text-xs font-extrabold text-muted">Interactive Math &amp; Physics Labs</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <button id="theme-toggle" onclick="toggleTheme()" class="btn-3d btn-slate px-3.5 py-2 rounded-xl text-xs sm:text-sm flex items-center gap-1.5">
+          <span id="theme-icon">☀️</span>
+          <span id="theme-label" class="hidden sm:inline">Light Mode</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 py-8 space-y-7">
+    <!-- Hero Banner -->
+    <section class="rblx-panel rounded-3xl p-6 sm:p-8 relative overflow-hidden">
+      <div class="absolute top-0 left-0 right-0 h-2 bg-gradient-to-r from-sky-400 via-emerald-400 to-amber-400"></div>
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="space-y-2 text-center md:text-left">
+          <span class="inline-flex items-center gap-2 bg-sky-500/20 border-2 border-sky-400/50 text-sky-400 px-3.5 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider">
+            🧱 Learn • Practice • Exam Arena
+          </span>
+          <h2 class="font-game text-3xl sm:text-4xl font-bold leading-tight">
+            Play, Master &amp; Ace Every Unit!
+          </h2>
+          <p class="text-muted text-sm sm:text-base max-w-2xl font-bold">
+            Choose your lab below to train with interactive manipulatives, earn BloxBux for avatar upgrades, defeat Boss Battles, and generate a verified Scorecard Image to share on WhatsApp.
+          </p>
+        </div>
+        <div class="flex items-center gap-3 shrink-0">
+          <div class="rblx-subpanel rounded-2xl px-4 py-3 text-center min-w-[100px]">
+            <div class="text-xs font-extrabold text-muted uppercase">Labs Live</div>
+            <div id="stat-total-labs" class="font-game text-3xl text-sky-400">0</div>
+          </div>
+          <div class="rblx-subpanel rounded-2xl px-4 py-3 text-center min-w-[100px]">
+            <div class="text-xs font-extrabold text-muted uppercase">Cleared</div>
+            <div id="stat-cleared-labs" class="font-game text-3xl text-emerald-400">0</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filter Bar -->
+    <section class="rblx-panel rounded-2xl p-4 flex flex-wrap items-center gap-3">
+      <input
+        id="search-input"
+        type="text"
+        placeholder="🔍 Search labs by title or topic..."
+        oninput="renderCatalog()"
+        class="rblx-input flex-1 min-w-[200px] px-4 py-2.5 rounded-xl font-bold text-sm"
+      />
+      <select id="filter-grade" onchange="renderCatalog()" class="rblx-input px-3.5 py-2.5 rounded-xl font-bold text-sm cursor-pointer">
+        <option value="all">All Grades</option>
+      </select>
+      <select id="filter-subject" onchange="renderCatalog()" class="rblx-input px-3.5 py-2.5 rounded-xl font-bold text-sm cursor-pointer">
+        <option value="all">All Subjects</option>
+      </select>
+      <select id="filter-lang" onchange="renderCatalog()" class="rblx-input px-3.5 py-2.5 rounded-xl font-bold text-sm cursor-pointer">
+        <option value="all">All Languages</option>
+        <option value="en">English</option>
+        <option value="ar">العربية</option>
+      </select>
+    </section>
+
+    <!-- Labs Grid -->
+    <section id="labs-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <!-- Populated dynamically from data/catalog.json -->
+    </section>
+
+    <!-- Empty State (Shown when catalog.json is empty) -->
+    <section id="empty-state" class="hidden rblx-panel rounded-3xl p-8 sm:p-12 text-center space-y-4">
+      <div class="text-6xl">🧱</div>
+      <h3 class="font-game text-2xl sm:text-3xl text-amber-400">Arena Ready — No Labs Uploaded Yet!</h3>
+      <p class="text-muted font-bold max-w-lg mx-auto text-sm sm:text-base">
+        Your hub template is live and ready. Whenever you upload a new lesson JSON into <code class="px-2 py-0.5 rounded bg-slate-800 text-sky-300">data/</code> and register it in <code class="px-2 py-0.5 rounded bg-slate-800 text-emerald-300">data/catalog.json</code>, its interactive card will automatically appear right here!
+      </p>
+      <div class="inline-flex flex-wrap justify-center gap-2 pt-2 text-xs font-extrabold">
+        <span class="px-3 py-1.5 rounded-xl rblx-subpanel text-sky-400">✅ 3 Modes Engine Ready</span>
+        <span class="px-3 py-1.5 rounded-xl rblx-subpanel text-emerald-400">✅ Tamper-Proof Image Scorecard Ready</span>
+        <span class="px-3 py-1.5 rounded-xl rblx-subpanel text-amber-400">✅ EN / AR Auto-RTL Ready</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="text-center py-6 text-xs font-bold text-muted">
+    BLOX LEARNING ARENA • Built for Interactive Mastery &amp; Exam Readiness
+  </footer>
+
+  <script>
+    let catalog = [];
+
+    function initTheme() {
+      const saved = localStorage.getItem('blox_theme') || 'dark';
+      applyTheme(saved);
+    }
+
+    function applyTheme(mode) {
+      const isLight = mode === 'light';
+      document.body.classList.toggle('light-mode', isLight);
+      document.getElementById('theme-icon').textContent = isLight ? '🌙' : '☀️';
+      document.getElementById('theme-label').textContent = isLight ? 'Dark Mode' : 'Light Mode';
+      localStorage.setItem('blox_theme', mode);
+    }
+
+    function toggleTheme() {
+      const isLight = document.body.classList.contains('light-mode');
+      applyTheme(isLight ? 'dark' : 'light');
+    }
+
+    async function loadCatalog() {
+      try {
+        const res = await fetch('data/catalog.json?v=' + Date.now());
+        if (!res.ok) throw new Error('Catalog not found');
+        catalog = await res.json();
+      } catch (e) {
+        catalog = [];
+      }
+      populateFilters();
+      renderCatalog();
+    }
+
+    function populateFilters() {
+      const grades = [...new Set(catalog.map(c => c.grade).filter(Boolean))];
+      const subjects = [...new Set(catalog.map(c => c.subject).filter(Boolean))];
+      const gSel = document.getElementById('filter-grade');
+      const sSel = document.getElementById('filter-subject');
+
+      grades.forEach(g => {
+        const opt = document.createElement('option');
+        opt.value = g;
+        opt.textContent = g;
+        gSel.appendChild(opt);
+      });
+      subjects.forEach(s => {
+        const opt = document.createElement('option');
+        opt.value = s;
+        opt.textContent = s;
+        sSel.appendChild(opt);
+      });
+    }
+
+    function renderCatalog() {
+      const grid = document.getElementById('labs-grid');
+      const empty = document.getElementById('empty-state');
+      const q = document.getElementById('search-input').value.trim().toLowerCase();
+      const g = document.getElementById('filter-grade').value;
+      const s = document.getElementById('filter-subject').value;
+      const l = document.getElementById('filter-lang').value;
+
+      document.getElementById('stat-total-labs').textContent = catalog.length;
+
+      let clearedCount = 0;
+      catalog.forEach(item => {
+        if (localStorage.getItem(`blox_best_${item.id}`)) clearedCount++;
+      });
+      document.getElementById('stat-cleared-labs').textContent = clearedCount;
+
+      const filtered = catalog.filter(item => {
+        const matchQ = !q || (item.title || '').toLowerCase().includes(q) || (item.description || '').toLowerCase().includes(q) || (item.unit || '').toLowerCase().includes(q);
+        const matchG = g === 'all' || item.grade === g;
+        const matchS = s === 'all' || item.subject === s;
+        const matchL = l === 'all' || (item.lang || 'en') === l;
+        return matchQ && matchG && matchS && matchL;
+      });
+
+      if (catalog.length === 0) {
+        grid.innerHTML = '';
+        empty.classList.remove('hidden');
+        return;
+      }
+
+      empty.classList.add('hidden');
+      if (filtered.length === 0) {
+        grid.innerHTML = `<div class="col-span-full rblx-panel rounded-2xl p-8 text-center font-bold text-muted">No labs match your current filter.</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(item => {
+        const best = localStorage.getItem(`blox_best_${item.id}`);
+        const href = item.customUrl ? item.customUrl : `lab.html?id=${encodeURIComponent(item.id)}`;
+        const isAr = item.lang === 'ar';
+        return `
+          <article class="rblx-panel rounded-3xl p-5 flex flex-col justify-between gap-4 hover:-translate-y-1 transition-transform" dir="${isAr ? 'rtl' : 'ltr'}">
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between gap-2 flex-wrap">
+                <span class="px-2.5 py-1 rounded-lg text-xs font-extrabold bg-sky-500/20 text-sky-400 border border-sky-400/40">
+                  ${item.grade || 'Lab'} • ${item.subject || 'STEM'}
+                </span>
+                ${item.isNew ? '<span class="px-2.5 py-0.5 rounded-full text-[11px] font-extrabold bg-emerald-500 text-slate-950 uppercase">NEW</span>' : ''}
+              </div>
+              <h3 class="font-game text-xl leading-snug">${item.icon || '🎮'} ${item.title}</h3>
+              <p class="text-xs sm:text-sm font-bold text-muted">${item.description || ''}</p>
+            </div>
+
+            <div class="space-y-3 pt-2 border-t-2 border-[var(--border-panel)]">
+              <div class="flex items-center justify-between text-xs font-extrabold">
+                <span class="text-muted">${item.stagesCount ? item.stagesCount + ' Stages' : 'Interactive Lab'}</span>
+                ${best ? `<span class="text-amber-400">🏆 Best: ${best}%</span>` : `<span class="text-muted">Not played yet</span>`}
+              </div>
+              <a href="${href}" class="btn-3d btn-green w-full py-3 rounded-2xl text-center block text-base">
+                ${isAr ? '🚀 ابدأ المختبر' : '🚀 LAUNCH LAB'}
+              </a>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    initTheme();
+    loadCatalog();
+  </script>
+</body>
+</html>

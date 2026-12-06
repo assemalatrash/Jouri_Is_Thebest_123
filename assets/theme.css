@@ -1,0 +1,298 @@
+/* ==========================================================================
+   BLOX LEARNING ARENA - UNIFIED THEME (Dark Navy Default + Classroom Light)
+   Motion Philosophy: "Calm While Thinking, Party When Achieving"
+   ========================================================================== */
+
+:root {
+  --bg-main: #0F172A;
+  --bg-panel: #1E293B;
+  --bg-panel-deep: #151E2E;
+  --bg-input: #0F172A;
+  --border-panel: #334155;
+  --shadow-panel: #090D16;
+  --text-main: #F8FAFC;
+  --text-muted: #94A3B8;
+  --stud-light: rgba(255, 255, 255, 0.055);
+  --stud-dark: rgba(0, 0, 0, 0.32);
+
+  --rblx-blue: #00A2FF;
+  --rblx-green: #00E676;
+  --rblx-gold: #FFD700;
+  --rblx-red: #FF4757;
+  --rblx-purple: #8B5CF6;
+}
+
+/* Classroom Light Mode (High Contrast for Smartboards & Bright Rooms) */
+body.light-mode {
+  --bg-main: #F1F5F9;
+  --bg-panel: #FFFFFF;
+  --bg-panel-deep: #F8FAFC;
+  --bg-input: #FFFFFF;
+  --border-panel: #CBD5E1;
+  --shadow-panel: #94A3B8;
+  --text-main: #0F172A;
+  --text-muted: #475569;
+  --stud-light: rgba(255, 255, 255, 0.75);
+  --stud-dark: rgba(15, 23, 42, 0.06);
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: 'Nunito', 'Cairo', sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  min-height: 100vh;
+  overflow-x: hidden;
+  transition: background-color 0.25s ease, color 0.25s ease;
+  /* Calm, static Roblox baseplate stud pattern */
+  background-image:
+    radial-gradient(circle at 18px 18px, var(--stud-light) 6px, transparent 7px),
+    radial-gradient(circle at 18px 20px, var(--stud-dark) 6px, transparent 7px);
+  background-size: 36px 36px;
+}
+
+.font-game {
+  font-family: 'Fredoka', 'Cairo', sans-serif;
+  letter-spacing: 0.02em;
+}
+
+/* Panels */
+.rblx-panel {
+  background: linear-gradient(180deg, var(--bg-panel) 0%, var(--bg-panel-deep) 100%);
+  border: 4px solid var(--border-panel);
+  box-shadow: 0 8px 0 var(--shadow-panel), 0 16px 32px rgba(0, 0, 0, 0.28);
+  transition: background 0.25s ease, border-color 0.25s ease;
+}
+
+.rblx-subpanel {
+  background-color: var(--bg-input);
+  border: 2px solid var(--border-panel);
+}
+
+.text-muted { color: var(--text-muted); }
+
+/* 3D Blocky Roblox Buttons */
+.btn-3d {
+  position: relative;
+  font-family: 'Fredoka', 'Cairo', sans-serif;
+  font-weight: 700;
+  border: 3px solid rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.08s ease, box-shadow 0.08s ease, filter 0.12s ease;
+}
+.btn-3d:hover:not(:disabled) { filter: brightness(1.07); }
+.btn-3d:active:not(:disabled) { transform: translateY(4px); }
+.btn-3d:disabled { opacity: 0.55; cursor: not-allowed; }
+
+.btn-green {
+  background: linear-gradient(180deg, #22F58C 0%, #00C853 100%);
+  color: #052E16;
+  box-shadow: 0 6px 0 #008E3B;
+}
+.btn-green:active:not(:disabled) { box-shadow: 0 2px 0 #008E3B; }
+
+.btn-blue {
+  background: linear-gradient(180deg, #38BDF8 0%, #0084D4 100%);
+  color: #FFFFFF;
+  box-shadow: 0 6px 0 #005B94;
+}
+.btn-blue:active:not(:disabled) { box-shadow: 0 2px 0 #005B94; }
+
+.btn-gold {
+  background: linear-gradient(180deg, #FFE44D 0%, #F59E0B 100%);
+  color: #451A03;
+  box-shadow: 0 6px 0 #B45309;
+}
+.btn-gold:active:not(:disabled) { box-shadow: 0 2px 0 #B45309; }
+
+.btn-purple {
+  background: linear-gradient(180deg, #A78BFA 0%, #7C3AED 100%);
+  color: #FFFFFF;
+  box-shadow: 0 6px 0 #4C1D95;
+}
+.btn-purple:active:not(:disabled) { box-shadow: 0 2px 0 #4C1D95; }
+
+.btn-red {
+  background: linear-gradient(180deg, #FF6B7A 0%, #E11D48 100%);
+  color: #FFFFFF;
+  box-shadow: 0 6px 0 #9F1239;
+}
+.btn-red:active:not(:disabled) { box-shadow: 0 2px 0 #9F1239; }
+
+.btn-slate {
+  background: linear-gradient(180deg, #475569 0%, #334155 100%);
+  color: #F8FAFC;
+  box-shadow: 0 5px 0 #1E293B;
+}
+.btn-slate:active:not(:disabled) { box-shadow: 0 1px 0 #1E293B; }
+
+.btn-option {
+  background: var(--bg-panel);
+  color: var(--text-main);
+  border: 3px solid var(--border-panel);
+  box-shadow: 0 5px 0 var(--shadow-panel);
+  transition: transform 0.1s ease, border-color 0.12s ease, box-shadow 0.1s ease;
+  cursor: pointer;
+}
+.btn-option:hover:not(:disabled) {
+  border-color: var(--rblx-blue);
+  transform: translateY(-2px);
+}
+.btn-option.selected {
+  border-color: var(--rblx-blue);
+  background: rgba(0, 162, 255, 0.18);
+  box-shadow: 0 5px 0 #005B94;
+}
+.btn-option.correct {
+  background: linear-gradient(180deg, #22C55E 0%, #16A34A 100%) !important;
+  border-color: #86EFAC !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 5px 0 #14532D !important;
+}
+.btn-option.wrong {
+  background: linear-gradient(180deg, #F43F5E 0%, #E11D48 100%) !important;
+  border-color: #FDA4AF !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 5px 0 #881337 !important;
+}
+
+/* Inputs */
+.rblx-input {
+  background-color: var(--bg-input);
+  color: var(--text-main);
+  border: 3px solid var(--border-panel);
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.rblx-input:focus {
+  border-color: var(--rblx-blue);
+  box-shadow: 0 0 0 4px rgba(0, 162, 255, 0.22);
+}
+
+/* Avatar Cards */
+.avatar-card {
+  background: var(--bg-input);
+  border: 3px solid var(--border-panel);
+  box-shadow: 0 5px 0 var(--shadow-panel);
+  transition: transform 0.15s ease, border-color 0.15s ease;
+  cursor: pointer;
+}
+.avatar-card:hover { transform: translateY(-4px); border-color: var(--rblx-blue); }
+.avatar-card.selected {
+  border-color: var(--rblx-green);
+  box-shadow: 0 0 18px rgba(0, 230, 118, 0.4), 0 5px 0 #008E3B;
+  transform: translateY(-4px);
+}
+
+/* Event-Driven Animations ("Party When Achieving") */
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-9px) rotate(-1deg); }
+  40% { transform: translateX(9px) rotate(1deg); }
+  60% { transform: translateX(-6px); }
+  80% { transform: translateX(6px); }
+}
+.animate-shake { animation: shake 0.42s ease-in-out; }
+
+@keyframes celebratePulse {
+  0% { box-shadow: 0 0 0 0 rgba(0, 230, 118, 0.65), 0 8px 0 var(--shadow-panel); }
+  60% { box-shadow: 0 0 0 18px rgba(0, 230, 118, 0), 0 8px 0 var(--shadow-panel); }
+  100% { box-shadow: 0 0 0 0 rgba(0, 230, 118, 0), 0 8px 0 var(--shadow-panel); }
+}
+.animate-celebrate { animation: celebratePulse 0.7s ease-out; }
+
+@keyframes avatarJump {
+  0% { transform: translateY(0) scale(1); }
+  45% { transform: translateY(-22px) scale(1.14) rotate(6deg); }
+  100% { transform: translateY(0) scale(1) rotate(0deg); }
+}
+.mini-avatar-jump { animation: avatarJump 0.48s cubic-bezier(0.34, 1.56, 0.64, 1); }
+
+@keyframes floatUp {
+  0% { opacity: 1; transform: translate(-50%, 0) scale(0.8); }
+  30% { opacity: 1; transform: translate(-50%, -26px) scale(1.15); }
+  100% { opacity: 0; transform: translate(-50%, -78px) scale(1); }
+}
+.floating-popup {
+  position: fixed;
+  z-index: 90;
+  pointer-events: none;
+  animation: floatUp 1.15s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  text-shadow: 0 3px 0 rgba(0, 0, 0, 0.55);
+}
+
+@keyframes laserSweep {
+  0% { opacity: 0; transform: scaleX(0); }
+  25% { opacity: 1; transform: scaleX(1); }
+  100% { opacity: 0; transform: scaleX(1); }
+}
+.laser-beam {
+  height: 10px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #38BDF8, #00E676, #FFD700);
+  box-shadow: 0 0 18px #00E676;
+  transform-origin: left center;
+  animation: laserSweep 0.55s ease-out forwards;
+}
+
+#red-flash {
+  position: fixed;
+  inset: 0;
+  background: rgba(255, 45, 85, 0.25);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.12s ease;
+  z-index: 80;
+}
+#red-flash.active { opacity: 1; }
+
+#confetti-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 85;
+}
+
+/* Custom Range Slider */
+input[type="range"].rblx-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 14px;
+  border-radius: 999px;
+  background: var(--border-panel);
+  outline: none;
+}
+input[type="range"].rblx-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: var(--rblx-gold);
+  border: 3px solid #451A03;
+  box-shadow: 0 3px 0 #451A03;
+  cursor: pointer;
+}
+
+/* Printable Noob Notebook */
+@media print {
+  body * { visibility: hidden; }
+  #printable-notebook, #printable-notebook * { visibility: visible; }
+  #printable-notebook {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+}
